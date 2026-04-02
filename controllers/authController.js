@@ -27,7 +27,7 @@ export const registerUser = async (req, res) => {
   }
 };
 
-// LOGIN (basic)
+// LOGIN
 export const loginUser = async (req, res) => {
   try {
     const { email, password } = req.body;

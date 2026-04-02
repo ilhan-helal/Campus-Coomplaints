@@ -1,6 +1,6 @@
 import User from "../models/user.js";
 
-// Check User (basic auth)
+// Check User
 export const protect = async (req, res, next) => {
   try {
     const { userId } = req.body;

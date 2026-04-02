@@ -1,6 +1,6 @@
 import Complaint from "../models/complaint.js";
 
-// CREATE complaint (Student)
+// CREATE complaint
 export const createComplaint = async (req, res) => {
   try {
     const complaint = await Complaint.create({
@@ -17,7 +17,7 @@ export const createComplaint = async (req, res) => {
   }
 };
 
-// GET all complaints (Admin)
+// GET all complaints
 export const getAllComplaints = async (req, res) => {
   try {
     const complaints = await Complaint.find().populate(
@@ -42,7 +42,7 @@ export const getMyComplaints = async (req, res) => {
   }
 };
 
-// UPDATE status (Admin)
+// UPDATE status 
 export const updateComplaintStatus = async (req, res) => {
   try {
     const { status, adminRemark } = req.body;
@@ -62,7 +62,7 @@ export const updateComplaintStatus = async (req, res) => {
   }
 };
 
-// DELETE complaint (optional)
+// DELETE complaint
 export const deleteComplaint = async (req, res) => {
   try {
     const complaint = await Complaint.findByIdAndDelete(req.params.id);
@@ -77,7 +77,7 @@ export const deleteComplaint = async (req, res) => {
   }
 };
 
-// RATE complaint (Student)
+// RATE complaint
 export const rateComplaint = async (req, res) => {
   try {
     const { rating, feedback } = req.body;
